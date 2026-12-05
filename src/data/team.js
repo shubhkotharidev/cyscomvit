@@ -27,7 +27,7 @@ export const cabinet = [
   {
     dept: 'EOC',
     members: [
-      { id: 15, name: 'Shruthi', role: 'EOC', photo: '/team/shruthi/webp' },
+      { id: 15, name: 'Shruthi', role: 'EOC', photo: '/team/shruthi.webp' },
       { id: 16, name: 'Advika', role: 'EOC', photo: '/team/advika.webp' },
       { id: 17, name: 'Gargi', role: 'EOC', photo: '' },
     ],
@@ -35,7 +35,7 @@ export const cabinet = [
   {
     dept: 'Tech',
     members: [
-      { id: 6, name: 'Dibyadipan', role: 'Tech Lead', photo: '' },
+      { id: 6, name: 'Dibyadipan', role: 'Tech Lead', photo: '/team/dibya.webp' },
       { id: 7, name: 'Guhan', role: 'Tech Lead', photo: '' },
     ],
   },
