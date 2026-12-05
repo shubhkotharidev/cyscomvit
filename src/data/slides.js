@@ -1,9 +1,9 @@
 export const slides = [
   {
     src: '/images/slide-1.webp',
-    title: 'Slide 1 title',
-    text: 'Slide 1 description',
-    details: '', // optional: shown when "Click to reveal details" is pressed
+    title: 'Discover Cyscom',
+    text: 'CYSCOM VIT Chennai was founded in 2023 by a group of passionate cybersecurity enthusiasts who recognized the need for a dedicated platform where students could learn, share knowledge, and grow together in the field of cybersecurity',
+    details: '', 
   },
   {
     src: '/images/slide-2.webp',
@@ -13,8 +13,8 @@ export const slides = [
   },
   {
     src: '/images/slide-3.webp',
-    title: 'Slide 3 title',
-    text: 'Slide 3 description',
+    title: 'Community Spirit',
+    text: 'Where hackers, defenders, and learners unite. Building the next generation of cybersecurity professionals.',
     details: '',
   },
 ]
