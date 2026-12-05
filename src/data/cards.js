@@ -12,7 +12,7 @@ export const cards = [
     title: 'CTFs and Events',
     text: 'Not just a challenge, it’s a journey. Every event helps you grow, hack smarter, and think deeper. And the next one? Already on the way...',
     video: '/videos/ctfs.webm',
-    href: '#events',
+    href: '#journey',
     cls: 'md:row-span-2 h-[28rem] md:h-auto',
   },
   {
