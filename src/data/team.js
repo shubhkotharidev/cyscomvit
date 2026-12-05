@@ -13,13 +13,13 @@ export const board = [
     id: 2,
     name: 'Krish',
     role: 'Vice President',
-    photo: '',
+    photo: '/team/krish.webp',
   },
   {
     id: 3,
     name: 'Chitwan',
     role: 'Secretary',
-    photo: '',
+    photo: '/team/chitwan.webp',
   },
 ]
 
@@ -27,7 +27,7 @@ export const cabinet = [
   {
     dept: 'EOC',
     members: [
-      { id: 15, name: 'Shruthi', role: 'EOC', photo: '' },
+      { id: 15, name: 'Shruthi', role: 'EOC', photo: '/team/shruthi/webp' },
       { id: 16, name: 'Advika', role: 'EOC', photo: '/team/advika.webp' },
       { id: 17, name: 'Gargi', role: 'EOC', photo: '' },
     ],
@@ -50,7 +50,7 @@ export const cabinet = [
     dept: 'Design',
     members: [
       { id: 8,  name: 'Navya', role: 'Design Lead', photo: '' },
-      { id: 9,  name: 'Saksham', role: 'Design Lead', photo: '' },
+      { id: 9,  name: 'Saksham', role: 'Design Lead', photo: '/team/saksham.webp' },
     ],
   },
   {
@@ -63,7 +63,7 @@ export const cabinet = [
   {
     dept: 'Management',
     members: [
-      { id: 12, name: 'Joeliyn', role: 'Management Lead', photo: '' },
+      { id: 12, name: 'Joeliyn', role: 'Management Lead', photo: '/team/joeliyn.webp' },
       { id: 13, name: 'Deepakshi', role: 'Management Lead', photo: '' },
       { id: 14, name: 'Suraj', role: 'Management Lead', photo: '' },
     ],
