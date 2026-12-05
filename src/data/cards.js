@@ -5,7 +5,7 @@ export const cards = [
     title: 'Monthly Highlights',
     text: 'Because the cyber world never sleeps — and neither do we. From threats to trends, from skills to stories — your cyber journey grows with every scroll. Welcome to this month’s edition.',
     img: '/images/highlights.webp',
-    href: '#events',
+    href: '/blogs',
     cls: 'md:col-span-2 h-[26rem] md:h-[38rem]',
   },
   {
@@ -27,7 +27,7 @@ export const cards = [
     title: 'Leaderboard',
     text: 'Each event shapes the leaderboard. Will the next flag push you higher?',
     img: '/images/leaderboard.webp',
-    href: '#events',
+    href: 'https://opensrc.cyscomvit.com',
     cls: 'h-[22rem] md:h-[25rem]',
   },
   {
