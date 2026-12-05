@@ -20,7 +20,7 @@ function Media({ c }) {
     return () => io.disconnect()
   }, [])
 
-  const cls = 'absolute inset-0 h-full w-full select-none object-cover transition-transform duration-700 ease-out group-hover:scale-105'
+  const cls = 'pointer-events-none absolute inset-0 h-full w-full select-none object-cover transition-transform duration-700 ease-out group-hover:scale-105'
 
   return c.video ? (
     <video
@@ -45,7 +45,13 @@ function Media({ c }) {
 
 function Card({ c }) {
   const Tag = c.href ? 'a' : 'div'
-  const link = c.href ? { href: c.href, ...(c.external && { target: '_blank', rel: 'noreferrer' }) } : {}
+const link = c.href
+  ? {
+      href: c.href,
+      ...(c.external && { target: '_blank', rel: 'noreferrer' }),
+      style: { cursor: 'pointer' },
+    }
+  : {}
 
   return (
     <Tag
@@ -59,7 +65,7 @@ function Card({ c }) {
       {(c.img || c.video) && (
         <>
           <Media c={c} />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/10 to-transparent" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/55 via-black/10 to-transparent" />
         </>
       )}
 
