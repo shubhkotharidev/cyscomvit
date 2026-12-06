@@ -143,7 +143,7 @@ export default function TeamPage() {
       >
         {/* Replace src with your real team photo */}
         <img
-          src="/team/group-photo.webp"
+          src="/images/slide-1.webp"
           alt="CYSCOM team group photo"
           loading="eager"
           draggable="false"
