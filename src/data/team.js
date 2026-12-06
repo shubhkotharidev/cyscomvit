@@ -29,7 +29,7 @@ export const cabinet = [
     members: [
       { id: 15, name: 'Shruthi', role: 'EOC', photo: '/team/shruthi.webp' },
       { id: 16, name: 'Advika', role: 'EOC', photo: '/team/advika.webp' },
-      { id: 17, name: 'Gargi', role: 'EOC', photo: '' },
+      { id: 17, name: 'Gargi', role: 'EOC', photo: '/team/gargi.webp' },
     ],
   },
   {
@@ -43,7 +43,7 @@ export const cabinet = [
     dept: 'Web Dev',
     members: [
       { id: 4, name: 'Shubh', role: 'Web Dev Lead', photo: '/team/shubh.webp' },
-      { id: 5, name: 'Anayy', role: 'Web Dev Lead', photo: '' },
+      { id: 5, name: 'Anayy', role: 'Web Dev Lead', photo: '/team/anay.webp' },
     ],
   },
   {
