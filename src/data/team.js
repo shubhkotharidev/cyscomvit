@@ -36,7 +36,7 @@ export const cabinet = [
     dept: 'Tech',
     members: [
       { id: 6, name: 'Dibyadipan', role: 'Tech Lead', photo: '/team/dibya.webp' },
-      { id: 7, name: 'Guhan', role: 'Tech Lead', photo: '' },
+      { id: 7, name: 'Guhan', role: 'Tech Lead', photo: '/team/guhan.webp' },
     ],
   },
   {
