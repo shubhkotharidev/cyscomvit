@@ -37,7 +37,7 @@ export const cards = [
   },
   {
     title: 'Team',
-    img: '/images/blogs.webp',
+    img: '/images/slide-1.webp',
     href: '/team',
     bottom: true,
     cls: 'h-[22rem] md:h-[32rem]',
