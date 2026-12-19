@@ -49,14 +49,14 @@ export const cabinet = [
   {
     dept: 'Design',
     members: [
-      { id: 8,  name: 'Navya', role: 'Design Lead', photo: '' },
+      { id: 8,  name: 'Navya', role: 'Design Lead', photo: '/team/navya.webp' },
       { id: 9,  name: 'Saksham', role: 'Design Lead', photo: '/team/saksham.webp' },
     ],
   },
   {
     dept: 'Social Media',
     members: [
-      { id: 10, name: 'Yukti', role: 'Social Media Lead', photo: '' },
+      { id: 10, name: 'Yukti', role: 'Social Media Lead', photo: '/team/yukti.webp' },
       { id: 11, name: 'Yuvashree', role: 'Social Media Lead', photo: '' },
     ],
   },
