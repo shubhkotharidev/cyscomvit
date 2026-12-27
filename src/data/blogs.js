@@ -42,4 +42,11 @@ export const blogs = [
     date: '2026-12-11',
     pdf:  '/blogs/threatflix-05.pdf',
   },
+  {
+    id: 5,
+    title: 'Threatflix 06',
+    cover: '/blog-covers/threatflix-cover.webp',
+    date: '2026-12-14',
+    pdf:  '/blogs/threatflix-06.pdf',
+  },
 ]
