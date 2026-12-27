@@ -43,7 +43,7 @@ export const blogs = [
     pdf:  '/blogs/threatflix-05.pdf',
   },
   {
-    id: 5,
+    id: 6,
     title: 'Threatflix 06',
     cover: '/blog-covers/threatflix-cover.webp',
     date: '2026-12-14',
